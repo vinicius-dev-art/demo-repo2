@@ -2,4 +2,4 @@
 
 Some text
 
-This project is being used to practice the commands from githubs
+This project is being used to practice the commands from github
